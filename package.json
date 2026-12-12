@@ -1,0 +1,12 @@
+{
+  "name": "bloom-and-bough",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Flower shop website with a rare-species cabinet, reviews and contact page.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
